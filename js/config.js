@@ -4,7 +4,7 @@
    ========================================================== */
 window.TIENDA = {
     nombre: 'Bella Mía',
-    lema: 'Moda y complementos',
+    lema: 'Elegancia que nace de ti',
     // Teléfono con prefijo de país, sin espacios ni "+" (para WhatsApp)
     whatsapp: '34611567619',
     telefonoVisible: '611 567 619',
@@ -15,7 +15,7 @@ window.TIENDA = {
         tiktok: 'https://www.tiktok.com/@bellamia_modas'
     },
     // Rellenar cuando se sepan (si se dejan vacíos, no se muestran)
-    direccion: '',
+    direccion: 'C/ Pablo Picasso, 1 · 14620 El Carpio (Córdoba)',
     horario: '',
-    mapa: 'https://share.google/2rFKsvTCPG5bWP9r3' // ficha de Google de la tienda
+    mapa: 'https://www.google.com/maps/dir/?api=1&destination=Calle+Pablo+Picasso+1,+14620+El+Carpio,+C%C3%B3rdoba'
 };

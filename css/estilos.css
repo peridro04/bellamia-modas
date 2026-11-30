@@ -1551,3 +1551,100 @@ a.pieza:focus-visible .flecha {
         min-width: 0;
     }
 }
+
+/* ---------- Logo en la cabecera ---------- */
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* ---------- Fotos de la tienda ---------- */
+
+.galeria-tienda {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 260px;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.galeria-tienda li {
+    overflow: hidden;
+    border-radius: var(--radio);
+    background: var(--acento-suave);
+}
+
+.galeria-tienda li.alta {
+    grid-row: span 2;
+}
+
+.galeria-tienda img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.galeria-tienda li:hover img {
+    transform: scale(1.04);
+}
+
+/* Sección de la tienda que aún no tiene fotos */
+.seccion-vacia {
+    max-width: 560px;
+    margin: 8px auto 0;
+    padding: 48px 32px;
+    border: 1px dashed #c9bfb4;
+    border-radius: var(--radio);
+    background: var(--blanco);
+    text-align: center;
+}
+
+.seccion-vacia h2 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.seccion-vacia p {
+    margin-bottom: 24px;
+    color: var(--gris);
+}
+
+@media (max-width: 1024px) {
+    .galeria-tienda {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .galeria-tienda {
+        grid-template-columns: 1fr 1fr;
+        grid-auto-rows: 200px;
+        gap: 10px;
+    }
+
+    .logo img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+}
+
+/* La última foto ocupa dos huecos para que no quede un hueco vacío */
+.galeria-tienda li:last-child {
+    grid-column: span 2;
+}

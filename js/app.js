@@ -81,7 +81,7 @@
     const mosaico = $('#mosaico');
     if (mosaico) {
         // En el mosaico los nombres no son encabezados, por eso van en <span>
-        ['conjunto', 'bolsos-y-monederos', 'perfume'].forEach((id) => { mosaico.insertAdjacentHTML('beforeend', piezaCategoria(cat(id), 'span')); });
+        ['perfume', 'camisetas', 'beauty'].forEach((id) => { mosaico.insertAdjacentHTML('beforeend', piezaCategoria(cat(id), 'span')); });
     }
 
     const secciones = $('#secciones');
@@ -124,6 +124,13 @@
             });
             titulo.textContent = c ? c.nombre : 'Toda la tienda';
             resultado.textContent = `${n} ${n === 1 ? 'producto' : 'productos'}${c ? ' en ' + c.nombre.toLowerCase() : ''}`;
+            // Sección sin fotos todavía: se invita a preguntar por WhatsApp
+            const vacia = $('#seccionVacia');
+            vacia.hidden = n > 0;
+            if (n === 0) {
+                $('#vaciaNombre').textContent = c.nombre.toLowerCase();
+                $('#vaciaWa').href = `https://wa.me/${T.whatsapp}?text=${encodeURIComponent(`¡Hola ${T.nombre}! ¿Qué tenéis en ${c.nombre.toLowerCase()}?`)}`;
+            }
             document.title = `${c ? c.nombre : 'Tienda'} | ${T.nombre}`;
             if (cambiarUrl) history.replaceState(null, '', c ? `?seccion=${id}` : 'tienda.html');
         };
