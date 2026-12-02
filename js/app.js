@@ -81,7 +81,7 @@
     const mosaico = $('#mosaico');
     if (mosaico) {
         // En el mosaico los nombres no son encabezados, por eso van en <span>
-        ['perfume', 'camisetas', 'beauty'].forEach((id) => { mosaico.insertAdjacentHTML('beforeend', piezaCategoria(cat(id), 'span')); });
+        ['conjunto', 'perfume', 'packs'].forEach((id) => { mosaico.insertAdjacentHTML('beforeend', piezaCategoria(cat(id), 'span')); });
     }
 
     const secciones = $('#secciones');
