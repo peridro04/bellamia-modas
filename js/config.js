@@ -11,7 +11,6 @@ window.TIENDA = {
     usuarioRedes: 'bellamia_modas',
     redes: {
         instagram: 'https://www.instagram.com/bellamia_modas/',
-        facebook: 'https://www.facebook.com/bellamia_modas',
         tiktok: 'https://www.tiktok.com/@bellamia_modas'
     },
     // Rellenar cuando se sepan (si se dejan vacíos, no se muestran)
